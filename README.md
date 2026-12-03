@@ -4,7 +4,7 @@ Design a 3D virtual environment to test the diverse conditions needed to develop
 
 > Submission for the [MathWorks Excellence in Innovation](https://github.com/mathworks/MathWorks-Excellence-in-Innovation) project: *3D Virtual Test Track for Autonomous Driving*.
 
-**Author:** [Your Name] · **Institution:** [Your Institution / Department] · **Contact:** [email or GitHub handle]
+**Author:** NISTHA DAS · **Institution:** TECHNO MAIN SALTLAKE · **Contact:** dasnistha34@gmail.com
 
 ---
 
